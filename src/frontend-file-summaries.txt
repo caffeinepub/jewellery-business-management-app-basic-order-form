@@ -1,0 +1,21 @@
+{
+  "frontend/src/App.tsx": "Main application component with Internet Identity authentication, user profile setup flow, and page navigation between dashboard and order creation with QueryClientProvider and ThemeProvider wrappers.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend operations including user profiles, employees, orders, repairs, and CSV export with automatic cache invalidation.",
+  "frontend/src/hooks/useEditor.ts": "Placeholder initialization function for editor setup.",
+  "frontend/src/config.ts": "Configuration loader for backend canister ID and Internet Identity derivation origin with actor creation helper.",
+  "frontend/src/components/Header.tsx": "Application header with jewellery business branding, navigation buttons, user profile dropdown with role badge (admin/employee), and logout functionality with solid black background and gold gradient accents.",
+  "frontend/src/components/Footer.tsx": "Footer component with minimal structure maintaining aesthetic spacing and black background styling without any text content or branding.",
+  "frontend/src/pages/Dashboard.tsx": "Dashboard with role-based statistics cards, sortable orders table, repair tracking, search/filter functionality, CSV export, and employee management for admins with gold-on-black theme, removing role simulation features.",
+  "frontend/src/pages/CreateOrder.tsx": "Multi-step order creation and editing wizard with 4 steps supporting both create and update modes, employee assignment dropdown, role-based status restrictions for employees, form validation, progress tracking, and solid black background with gold-themed design.",
+  "frontend/src/components/steps/BasicDetailsStep.tsx": "First step of order creation form collecting date, bill number, customer info, material, item, and order type with validation.",
+  "frontend/src/components/steps/WeightStep.tsx": "Second step collecting weight information with auto-calculated total weight display in dark mode amber-themed card.",
+  "frontend/src/components/steps/AmountStep.tsx": "Third step collecting cost information with auto-calculated total cost display in dark mode amber-themed card.",
+  "frontend/src/components/steps/CompletionStep.tsx": "Final step of order creation form collecting delivery date, employee assignment from dropdown, status selection (with role-based restrictions for employees), and remarks with validation.",
+  "frontend/src/components/OrderDetailsDialog.tsx": "Modal dialog displaying complete order information organized in sections with employee names resolved from principals, solid black background, amber-themed borders, and role-based action buttons (edit for all, delete for admin only).",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring solid black (#000000) background with bright vibrant gold and amber accents for premium jewellery business aesthetic with high contrast for accessibility.",
+  "frontend/src/components/LoginScreen.tsx": "Login screen component with Internet Identity authentication featuring solid black background, gold/amber accents, and secure authentication messaging.",
+  "frontend/src/components/ProfileSetup.tsx": "User profile setup component for first-time login with solid black background, collecting user name and business name with validation and gold/amber themed accents.",
+  "frontend/src/components/RepairingForm.tsx": "Repair form modal component with fields for date, material, item, charges, employee assignment dropdown, delivery date, and status dropdown (Pending/Delivered), featuring form validation and success confirmation message with black background and gold/amber accents.",
+  "frontend/src/components/EmployeeManagement.tsx": "Employee management component for admin users to add new employees and view all registered employees with their roles in a table, featuring gold/amber themed styling on black background.",
+  "frontend/src/components/RoleSimulator.tsx": "Role simulation component for admin users with dropdown to select admin or employee roles, displays current simulated role with icon, and provides switch/reset functionality with gold-themed styling on black background."
+}

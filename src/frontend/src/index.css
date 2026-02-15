@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        /* Solid Black Background Theme with Bright Gold & Amber */
+        --background: 0 0 0;
+        --foreground: 0.96 0.005 50;
+        --card: 0 0 0;
+        --card-foreground: 0.96 0.005 50;
+        --popover: 0 0 0;
+        --popover-foreground: 0.96 0.005 50;
+        /* Bright vibrant amber primary */
+        --primary: 0.72 0.26 55;
+        --primary-foreground: 0 0 0;
+        /* Amber secondary */
+        --secondary: 0.28 0.04 50;
+        --secondary-foreground: 0.96 0.005 50;
+        --muted: 0.15 0.02 240;
+        --muted-foreground: 0.65 0.01 50;
+        /* Bright amber accent */
+        --accent: 0.32 0.06 50;
+        --accent-foreground: 0.96 0.005 50;
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.98 0.005 50;
+        /* Borders with amber tint */
+        --border: 0.25 0.03 45;
+        --input: 0.25 0.03 45;
+        --ring: 0.72 0.26 55;
+        /* Chart colors with bright warm tones */
+        --chart-1: 0.74 0.28 55;
+        --chart-2: 0.70 0.24 50;
+        --chart-3: 0.76 0.22 60;
+        --chart-4: 0.72 0.26 52;
+        --chart-5: 0.75 0.25 54;
+        /* Sidebar with black theme */
+        --sidebar: 0 0 0;
+        --sidebar-foreground: 0.96 0.005 50;
+        --sidebar-primary: 0.72 0.26 55;
+        --sidebar-primary-foreground: 0 0 0;
+        --sidebar-accent: 0.28 0.04 240;
+        --sidebar-accent-foreground: 0.96 0.005 50;
+        --sidebar-border: 0.25 0.03 45;
+        --sidebar-ring: 0.72 0.26 55;
+    }
+
+    .dark {
+        /* Solid Black Background Theme with Bright Gold & Amber */
+        --background: 0 0 0;
+        --foreground: 0.96 0.005 50;
+        --card: 0 0 0;
+        --card-foreground: 0.96 0.005 50;
+        --popover: 0 0 0;
+        --popover-foreground: 0.96 0.005 50;
+        /* Bright vibrant amber primary for dark mode */
+        --primary: 0.72 0.26 55;
+        --primary-foreground: 0 0 0;
+        /* Dark amber secondary */
+        --secondary: 0.28 0.04 50;
+        --secondary-foreground: 0.96 0.005 50;
+        --muted: 0.15 0.02 240;
+        --muted-foreground: 0.65 0.01 50;
+        /* Bright amber accent for dark mode */
+        --accent: 0.32 0.06 50;
+        --accent-foreground: 0.96 0.005 50;
+        --destructive: 0.60 0.22 25;
+        --destructive-foreground: 0.98 0.005 50;
+        /* Borders with amber tint for dark mode */
+        --border: 0.25 0.03 45;
+        --input: 0.25 0.03 45;
+        --ring: 0.72 0.26 55;
+        /* Chart colors optimized for dark mode */
+        --chart-1: 0.74 0.28 55;
+        --chart-2: 0.70 0.24 50;
+        --chart-3: 0.76 0.22 60;
+        --chart-4: 0.72 0.26 52;
+        --chart-5: 0.75 0.25 54;
+        /* Sidebar with dark amber theme */
+        --sidebar: 0 0 0;
+        --sidebar-foreground: 0.96 0.005 50;
+        --sidebar-primary: 0.72 0.26 55;
+        --sidebar-primary-foreground: 0 0 0;
+        --sidebar-accent: 0.28 0.04 240;
+        --sidebar-accent-foreground: 0.96 0.005 50;
+        --sidebar-border: 0.25 0.03 45;
+        --sidebar-ring: 0.72 0.26 55;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
